@@ -1,7 +1,7 @@
 # HPB - Wiki
 
 ## Lista delle Funzioni
-`Lista aggiornata per la versione v0.9.1`
+`Lista aggiornata per la versione v1.0 build2`
 
 ## ATTENZIONE!
 Ricordiamo che tutte le funzioni di HPB danno come risultato un `return` quindi per recuperare un risultato basterà impostare così il codice:<br>
