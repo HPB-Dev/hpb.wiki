@@ -25,6 +25,6 @@ $hpb->funzione();
 
 La stessa cosa per recuperare un valore da una funzione
 
-``php
+```php
 $lol = $hpb->funzione();
 ```
